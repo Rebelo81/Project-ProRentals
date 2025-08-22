@@ -1,0 +1,17 @@
+{
+  "name": "@pro-rentals/database",
+  "version": "1.0.0",
+  "scripts": {
+    "db:push": "prisma db push",
+    "db:seed": "tsx prisma/seed.ts",
+    "studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.8.1",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "prisma": "^5.8.1",
+    "tsx": "^4.7.0"
+  }
+}
